@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.pyc
+*.cache
+.env*
+*.key
+*.pem
+site/
+tiles/
+runs/
+result.mp4*
+single.mp4*
+Ultralytics/
+.DS_Store
+result-*.mp4*

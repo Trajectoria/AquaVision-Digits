@@ -1,0 +1,13 @@
+{
+  "url": "https://green-leaf-55cb.ovo-wxy07.workers.dev/",
+  "sha256": {
+    "site.html": "2b1713bedd5d3b8a5a2dcbcfc3cc46b7caeeb4e99484af915e8cd2622e9a71f8",
+    "world.js": "b8362748162db9436602dd0914571a565567453660e1986ea0f888961b364321",
+    "props.js": "6af44b585e05c18285ab8e31aba19150f621aeb524a9f91ea9f75f75c7eaa55f",
+    "rov.js": "5f0d87c8760508d0ec3ebe7a5b3b21ca016e116ed66f1019f8b200c860e65046",
+    "water.js": "35b85ebfc78b5d13194c156e666c999c89c968b3870f75a7702c667c0ac747e6",
+    "app.js": "3d3bb1900cc1257c7888095917a231d131cc7d95f0e65d0cbcb51d9ea7565888",
+    "style.css": "184d921278ccce426111be0f62c2f0ebab2ebd41886bbcb346c092067a17f162",
+    "build/three.min.js": "170c6789f43217c96b3170f4b42fafe135de7f7cd48497a4218f9757ee1d49fa"
+  }
+}
